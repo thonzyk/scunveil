@@ -13,6 +13,13 @@ The model operates on one cell-level count vector at a time. It does not require
 cell-type, tissue, donor, batch, or dataset labels, and it does not perform
 dataset-specific training during inference.
 
+## Browser app
+
+From a local clone, [open the scUNVEIL web app](./webapp/index.html). If your
+Markdown viewer shows the HTML source, open `webapp/index.html` directly in a
+browser. The app processes H5AD files on your device and uses an internet
+connection to load its runtime libraries and model weights.
+
 ## Installation
 
 scUNVEIL supports Python 3.9 through 3.12.
