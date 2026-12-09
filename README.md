@@ -15,11 +15,20 @@ dataset-specific training during inference.
 
 ## Browser app
 
-The easiest way to run scUNVEIL is to [open the hosted web application](https://tomashonzik.com/scunveil) directly in your browser. No installation is required.
+The easiest way to run scUNVEIL is to open the hosted web application directly in your browser:
 
-Alternatively, from a local clone, [open the scUNVEIL web app](./webapp/index.html). If your Markdown viewer shows the HTML source, open `webapp/index.html` directly in a browser.
+**https://tools.cds.zcu.cz/scunveil/**
+
+No installation is required.
 
 The app processes H5AD files locally on your device and uses an internet connection to load its runtime libraries and model weights.
+
+<details>
+<summary>Alternative access</summary>
+
+If the primary server is unavailable, the application can also be accessed at https://tomashonzik.com/scunveil.
+
+</details>
 
 ## Installation
 
